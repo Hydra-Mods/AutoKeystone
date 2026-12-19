@@ -1,9 +1,8 @@
-## Interface: 110105
+## Interface: 120107
 ## Author: Hydra
-## Version: 2.03
+## Version: 2.29
 ## Title: Auto Keystone
 ## Notes: Automatically insert keystones into the Font of Power
-## SavedVariables: AutoKeystoneDB
 ## IconTexture: Interface\Icons\inv_relics_hourglass
 
 AutoKeystone.lua
